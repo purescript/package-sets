@@ -3335,7 +3335,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-components.git"
-  , version = "v0.1.0"
+  , version = "v0.1.2"
   }
 , hylograph-d3-kernel =
   { dependencies =
@@ -3409,7 +3409,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-forces.git"
-  , version = "v0.1.0"
+  , version = "v0.2.0"
   }
 , hylograph-graph =
   { dependencies =
@@ -3443,6 +3443,7 @@
     , "maybe"
     , "numbers"
     , "ordered-collections"
+    , "orders"
     , "prelude"
     , "strings"
     , "transformers"
@@ -3450,7 +3451,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-layout.git"
-  , version = "v0.6.0"
+  , version = "v0.7.0"
   }
 , hylograph-music =
   { dependencies =
@@ -3466,7 +3467,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-music.git"
-  , version = "v0.4.0"
+  , version = "v0.4.1"
   }
 , hylograph-optics =
   { dependencies =
@@ -3518,7 +3519,7 @@
     , "web-uievents"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-selection.git"
-  , version = "v0.6.0"
+  , version = "v0.7.0"
   }
 , hylograph-simulation =
   { dependencies =
@@ -3547,7 +3548,7 @@
     , "web-dom"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-simulation.git"
-  , version = "v2.0.0"
+  , version = "v2.0.2"
   }
 , hylograph-simulation-core =
   { dependencies =
@@ -3575,7 +3576,7 @@
     ]
   , repo =
     "https://github.com/afcondon/purescript-hylograph-simulation-halogen.git"
-  , version = "v0.6.0"
+  , version = "v0.6.1"
   }
 , hylograph-transitions =
   { dependencies =
@@ -3598,7 +3599,7 @@
 , hylograph-wasm-kernel =
   { dependencies = [ "aff", "effect", "hylograph-simulation", "prelude" ]
   , repo = "https://github.com/afcondon/purescript-hylograph-wasm-kernel.git"
-  , version = "v1.0.0"
+  , version = "v1.0.1"
   }
 , hyrule =
   { dependencies =
@@ -6818,6 +6819,11 @@
   , repo = "https://github.com/truqu/purescript-read.git"
   , version = "v1.0.1"
   }
+, rebus =
+  { dependencies = [ "arrays", "maybe", "prelude", "strings" ]
+  , repo = "https://github.com/afcondon/purescript-rebus.git"
+  , version = "v0.1.0"
+  }
 , recharts =
   { dependencies =
     [ "maybe", "nullable", "react-basic", "react-basic-hooks", "unsafe-coerce" ]
@@ -7248,7 +7254,7 @@
 , sigil-hats =
   { dependencies = [ "hylograph-selection", "maybe", "prelude", "sigil" ]
   , repo = "https://github.com/afcondon/purescript-sigil-hats.git"
-  , version = "v0.3.0"
+  , version = "v0.3.1"
   }
 , signal =
   { dependencies =
@@ -9906,6 +9912,7 @@
     , "effect"
     , "exceptions"
     , "foldable-traversable"
+    , "foreign"
     , "maybe"
     , "nullable"
     , "ordered-collections"
@@ -9923,7 +9930,7 @@
     , "yoga-om"
     ]
   , repo = "https://github.com/rowtype-yoga/purescript-yoga-om-layer.git"
-  , version = "v2.1.0"
+  , version = "v2.2.0"
   }
 , yoga-om-strom =
   { dependencies =
