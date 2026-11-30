@@ -3430,6 +3430,22 @@
   , repo = "https://github.com/afcondon/purescript-hylograph-graph.git"
   , version = "v0.3.1"
   }
+, hylograph-isometric =
+  { dependencies =
+    [ "arrays"
+    , "foldable-traversable"
+    , "hylograph-selection"
+    , "integers"
+    , "maybe"
+    , "numbers"
+    , "ordered-collections"
+    , "prelude"
+    , "st"
+    , "tuples"
+    ]
+  , repo = "https://github.com/afcondon/purescript-hylograph-isometric.git"
+  , version = "v0.1.0"
+  }
 , hylograph-layout =
   { dependencies =
     [ "arrays"
@@ -6344,7 +6360,7 @@
     , "unfoldable"
     ]
   , repo = "https://github.com/roman-mkh/puregrain.git"
-  , version = "v0.3.1"
+  , version = "v0.4.0"
   }
 , purs-solid =
   { dependencies =
