@@ -3360,13 +3360,38 @@
   { dependencies =
     [ "arrays"
     , "foldable-traversable"
+    , "hylograph-graph"
     , "maybe"
     , "ordered-collections"
     , "prelude"
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-flow.git"
-  , version = "v0.2.0"
+  , version = "v0.2.1"
+  }
+, hylograph-flow-file-format =
+  { dependencies =
+    [ "argonaut-core"
+    , "arrays"
+    , "bifunctors"
+    , "codec"
+    , "codec-argonaut"
+    , "control"
+    , "either"
+    , "foldable-traversable"
+    , "hylograph-flow"
+    , "integers"
+    , "maybe"
+    , "numbers"
+    , "ordered-collections"
+    , "parsing"
+    , "prelude"
+    , "strings"
+    , "tuples"
+    ]
+  , repo =
+    "https://github.com/afcondon/purescript-hylograph-flow-file-format.git"
+  , version = "v0.1.0"
   }
 , hylograph-flow-render =
   { dependencies =
@@ -3388,7 +3413,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-flow-render.git"
-  , version = "v0.7.2"
+  , version = "v0.8.0"
   }
 , hylograph-forces =
   { dependencies =
@@ -3428,7 +3453,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-graph.git"
-  , version = "v0.3.1"
+  , version = "v0.3.2"
   }
 , hylograph-isometric =
   { dependencies =
@@ -3506,6 +3531,7 @@
     [ "arrays"
     , "colors"
     , "contravariant"
+    , "control"
     , "datetime"
     , "effect"
     , "either"
@@ -3535,7 +3561,7 @@
     , "web-uievents"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-selection.git"
-  , version = "v0.7.0"
+  , version = "v0.8.0"
   }
 , hylograph-simulation =
   { dependencies =
@@ -6398,7 +6424,7 @@
     , "web-xhr"
     ]
   , repo = "https://github.com/arazorda/purs-solid.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , pursfmt =
   { dependencies =
