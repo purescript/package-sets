@@ -547,7 +547,7 @@
     , "prelude"
     ]
   , repo = "https://github.com/afcondon/purescript-baskerville.git"
-  , version = "v0.1.3"
+  , version = "v0.1.4"
   }
 , baskerville-mycroft =
   { dependencies =
@@ -3154,7 +3154,7 @@
     , "web-uievents"
     ]
   , repo = "https://github.com/afcondon/purescript-halogen-widgets.git"
-  , version = "v0.3.1"
+  , version = "v0.6.0"
   }
 , halogen-xterm =
   { dependencies =
@@ -3188,9 +3188,15 @@
   }
 , harmonia =
   { dependencies =
-    [ "arrays", "foldable-traversable", "maybe", "prelude", "tuples" ]
+    [ "arrays"
+    , "foldable-traversable"
+    , "integers"
+    , "maybe"
+    , "prelude"
+    , "tuples"
+    ]
   , repo = "https://github.com/afcondon/purescript-harmonia.git"
-  , version = "v0.2.0"
+  , version = "v0.3.0"
   }
 , heckin =
   { dependencies =
@@ -3524,7 +3530,7 @@
     , "tree-rose"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-optics.git"
-  , version = "v0.1.0"
+  , version = "v0.2.1"
   }
 , hylograph-selection =
   { dependencies =
@@ -4283,7 +4289,7 @@
   { dependencies =
     [ "foldable-traversable", "maybe", "newtype", "numbers", "prelude" ]
   , repo = "https://github.com/afcondon/purescript-linear.git"
-  , version = "v0.1.0"
+  , version = "v0.2.0"
   }
 , lists =
   { dependencies =
@@ -5677,6 +5683,18 @@
   , repo = "https://github.com/purescript-contrib/purescript-optparse.git"
   , version = "v6.0.0"
   }
+, order-theory =
+  { dependencies =
+    [ "foldable-traversable"
+    , "maybe"
+    , "newtype"
+    , "ordered-collections"
+    , "prelude"
+    , "tuples"
+    ]
+  , repo = "https://github.com/afcondon/purescript-order-theory.git"
+  , version = "v0.1.0"
+  }
 , ordered-collections =
   { dependencies =
     [ "arrays"
@@ -6386,7 +6404,7 @@
     , "unfoldable"
     ]
   , repo = "https://github.com/roman-mkh/puregrain.git"
-  , version = "v0.6.0"
+  , version = "v0.7.0"
   }
 , purs-solid =
   { dependencies =
@@ -7291,7 +7309,7 @@
     , "web-dom"
     ]
   , repo = "https://github.com/afcondon/purescript-sigil.git"
-  , version = "v0.3.0"
+  , version = "v0.4.0"
   }
 , sigil-hats =
   { dependencies = [ "hylograph-selection", "maybe", "prelude", "sigil" ]
@@ -10094,7 +10112,6 @@
     , "prelude"
     , "react-basic"
     , "react-basic-hooks"
-    , "record"
     , "type-equality"
     , "typelevel-prelude"
     , "unsafe-coerce"
@@ -10104,7 +10121,7 @@
     , "web-touchevents"
     ]
   , repo = "https://github.com/rowtype-yoga/purescript-yoga-react-dom.git"
-  , version = "v2.0.1"
+  , version = "v3.0.0"
   }
 , yoga-react-native =
   { dependencies =
@@ -10197,6 +10214,7 @@
     , "effect"
     , "foreign-object"
     , "integers"
+    , "js-timers"
     , "maybe"
     , "newtype"
     , "nullable"
@@ -10204,14 +10222,16 @@
     , "react-basic"
     , "react-basic-dom"
     , "react-basic-hooks"
+    , "strings"
     , "tuples"
     , "unsafe-coerce"
     , "web-dom"
     , "yoga-react"
     , "yoga-react-dom"
+    , "yoga-vim"
     ]
   , repo = "https://github.com/rowtype-yoga/purescript-yoga-shadcn.git"
-  , version = "v1.0.5"
+  , version = "v2.0.0"
   }
 , yoga-sql-types =
   { dependencies =
@@ -10403,6 +10423,37 @@
     ]
   , repo = "https://github.com/shamansir/purescript-yoga-tree-utils.git"
   , version = "v1.0.0"
+  }
+, yoga-vim =
+  { dependencies =
+    [ "arrays"
+    , "control"
+    , "datetime"
+    , "effect"
+    , "filterable"
+    , "foldable-traversable"
+    , "integers"
+    , "maybe"
+    , "newtype"
+    , "now"
+    , "nullable"
+    , "numbers"
+    , "ordered-collections"
+    , "prelude"
+    , "react-basic"
+    , "react-basic-hooks"
+    , "refs"
+    , "strings"
+    , "tuples"
+    , "variant"
+    , "web-dom"
+    , "web-events"
+    , "web-html"
+    , "web-uievents"
+    , "yoga-react-dom"
+    ]
+  , repo = "https://github.com/rowtype-yoga/purescript-yoga-vim.git"
+  , version = "v0.1.0"
   }
 , z3 =
   { dependencies =
