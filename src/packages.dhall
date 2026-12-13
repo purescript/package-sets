@@ -564,7 +564,7 @@
     , "transformers"
     ]
   , repo = "https://github.com/afcondon/purescript-baskerville-mycroft.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , benchlib =
   { dependencies =
@@ -3516,6 +3516,18 @@
   , repo = "https://github.com/afcondon/purescript-hylograph-music.git"
   , version = "v0.4.1"
   }
+, hylograph-onion =
+  { dependencies =
+    [ "arrays"
+    , "hylograph-selection"
+    , "integers"
+    , "maybe"
+    , "numbers"
+    , "prelude"
+    ]
+  , repo = "https://github.com/afcondon/purescript-hylograph-onion.git"
+  , version = "v0.1.0"
+  }
 , hylograph-optics =
   { dependencies =
     [ "arrays"
@@ -4776,7 +4788,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-mycroft.git"
-  , version = "v0.1.1"
+  , version = "v1.0.0"
   }
 , mycroft-z3-wasm =
   { dependencies =
