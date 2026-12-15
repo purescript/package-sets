@@ -3341,7 +3341,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-components.git"
-  , version = "v0.1.2"
+  , version = "v0.1.3"
   }
 , hylograph-d3-kernel =
   { dependencies =
@@ -3608,7 +3608,7 @@
     , "web-dom"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-simulation.git"
-  , version = "v2.0.2"
+  , version = "v2.0.3"
   }
 , hylograph-simulation-core =
   { dependencies =
@@ -3623,7 +3623,7 @@
     ]
   , repo =
     "https://github.com/afcondon/purescript-hylograph-simulation-core.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , hylograph-simulation-halogen =
   { dependencies =
@@ -4778,6 +4778,7 @@
     , "either"
     , "exceptions"
     , "foldable-traversable"
+    , "integers"
     , "lists"
     , "maybe"
     , "ordered-collections"
@@ -4788,7 +4789,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-mycroft.git"
-  , version = "v1.0.0"
+  , version = "v1.1.0"
   }
 , mycroft-z3-wasm =
   { dependencies =
@@ -7326,7 +7327,7 @@
 , sigil-hats =
   { dependencies = [ "hylograph-selection", "maybe", "prelude", "sigil" ]
   , repo = "https://github.com/afcondon/purescript-sigil-hats.git"
-  , version = "v0.3.1"
+  , version = "v0.3.2"
   }
 , signal =
   { dependencies =
@@ -7656,6 +7657,30 @@
   , repo =
     "https://github.com/purescript-spec/purescript-spec-reporter-xunit.git"
   , version = "v0.7.1"
+  }
+, specimen =
+  { dependencies =
+    [ "aff"
+    , "aff-promise"
+    , "arrays"
+    , "console"
+    , "effect"
+    , "either"
+    , "exceptions"
+    , "foldable-traversable"
+    , "halogen"
+    , "halogen-vdom-string-renderer"
+    , "maybe"
+    , "newtype"
+    , "nullable"
+    , "ordered-collections"
+    , "prelude"
+    , "strings"
+    , "tuples"
+    , "web-dom"
+    ]
+  , repo = "https://github.com/afcondon/specimen.git"
+  , version = "v0.1.0"
   }
 , splitmix =
   { dependencies =
@@ -10465,7 +10490,7 @@
     , "yoga-react-dom"
     ]
   , repo = "https://github.com/rowtype-yoga/purescript-yoga-vim.git"
-  , version = "v0.1.0"
+  , version = "v0.2.0"
   }
 , z3 =
   { dependencies =
