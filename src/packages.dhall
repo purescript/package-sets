@@ -3499,6 +3499,30 @@
   , repo = "https://github.com/afcondon/purescript-hylograph-graph.git"
   , version = "v0.3.2"
   }
+, hylograph-graph-json =
+  { dependencies =
+    [ "argonaut-core"
+    , "arrays"
+    , "bifunctors"
+    , "codec-argonaut"
+    , "either"
+    , "foldable-traversable"
+    , "foreign-object"
+    , "hylograph-graph"
+    , "hylograph-layout"
+    , "hylograph-simulation"
+    , "integers"
+    , "maybe"
+    , "nullable"
+    , "ordered-collections"
+    , "prelude"
+    , "profunctor"
+    , "strings"
+    , "tuples"
+    ]
+  , repo = "https://github.com/afcondon/purescript-hylograph-graph-json.git"
+  , version = "v0.2.0"
+  }
 , hylograph-isometric =
   { dependencies =
     [ "arrays"
@@ -3537,6 +3561,24 @@
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-layout.git"
   , version = "v0.7.0"
+  }
+, hylograph-layout-components =
+  { dependencies =
+    [ "aff"
+    , "arrays"
+    , "foldable-traversable"
+    , "halogen"
+    , "hylograph-components"
+    , "hylograph-layout"
+    , "hylograph-selection"
+    , "maybe"
+    , "ordered-collections"
+    , "prelude"
+    , "tuples"
+    ]
+  , repo =
+    "https://github.com/afcondon/purescript-hylograph-layout-components.git"
+  , version = "v0.1.0"
   }
 , hylograph-music =
   { dependencies =
@@ -6464,20 +6506,28 @@
     , "argonaut-core"
     , "arraybuffer-types"
     , "arrays"
+    , "bifunctors"
+    , "console"
     , "dom-indexed"
     , "effect"
     , "either"
     , "exceptions"
+    , "fetch"
     , "foldable-traversable"
     , "foreign-object"
     , "functions"
     , "integers"
     , "maybe"
     , "media-types"
+    , "newtype"
     , "nullable"
+    , "parallel"
     , "prelude"
+    , "record"
+    , "refs"
     , "strings"
     , "tailrec"
+    , "transformers"
     , "tuples"
     , "type-equality"
     , "unsafe-coerce"
@@ -6493,7 +6543,7 @@
     , "web-xhr"
     ]
   , repo = "https://github.com/arazorda/purs-solid.git"
-  , version = "v0.1.1"
+  , version = "v0.3.0"
   }
 , pursfmt =
   { dependencies =
