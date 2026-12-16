@@ -564,7 +564,7 @@
     , "transformers"
     ]
   , repo = "https://github.com/afcondon/purescript-baskerville-mycroft.git"
-  , version = "v0.1.1"
+  , version = "v0.1.2"
   }
 , benchlib =
   { dependencies =
@@ -2582,6 +2582,44 @@
   , repo = "https://github.com/smilack/purescript-gesso.git"
   , version = "v1.0.1"
   }
+, glassbox =
+  { dependencies =
+    [ "argonaut-core"
+    , "arrays"
+    , "bifunctors"
+    , "codec"
+    , "codec-argonaut"
+    , "control"
+    , "either"
+    , "foldable-traversable"
+    , "foreign-object"
+    , "integers"
+    , "maybe"
+    , "numbers"
+    , "ordered-collections"
+    , "parsing"
+    , "prelude"
+    , "record"
+    , "strings"
+    , "tuples"
+    , "variant"
+    ]
+  , repo = "https://github.com/afcondon/purescript-glassbox.git"
+  , version = "v0.1.0"
+  }
+, glassbox-draw =
+  { dependencies =
+    [ "glassbox"
+    , "hylograph-graph"
+    , "hylograph-layout"
+    , "maybe"
+    , "prelude"
+    , "strings"
+    , "tuples"
+    ]
+  , repo = "https://github.com/afcondon/purescript-glassbox-draw.git"
+  , version = "v0.1.0"
+  }
 , gojs =
   { dependencies =
     [ "effect"
@@ -3322,7 +3360,7 @@
 , hylograph-canvas =
   { dependencies = [ "effect", "prelude" ]
   , repo = "https://github.com/afcondon/purescript-hylograph-canvas.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , hylograph-components =
   { dependencies =
@@ -3475,7 +3513,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-isometric.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , hylograph-layout =
   { dependencies =
@@ -3514,7 +3552,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-music.git"
-  , version = "v0.4.1"
+  , version = "v0.4.2"
   }
 , hylograph-onion =
   { dependencies =
@@ -4795,7 +4833,7 @@
   { dependencies =
     [ "aff", "aff-promise", "effect", "maybe", "mycroft", "prelude" ]
   , repo = "https://github.com/afcondon/purescript-mycroft-z3-wasm.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , mysql =
   { dependencies =
