@@ -1707,7 +1707,7 @@
     , "unsafe-coerce"
     ]
   , repo = "https://github.com/collegevine/purescript-elmish.git"
-  , version = "v0.16.0"
+  , version = "v0.16.1"
   }
 , elmish-enzyme =
   { dependencies =
@@ -3236,6 +3236,31 @@
   , repo = "https://github.com/afcondon/purescript-harmonia.git"
   , version = "v0.3.0"
   }
+, hawser =
+  { dependencies =
+    [ "argonaut-core"
+    , "arrays"
+    , "const"
+    , "control"
+    , "either"
+    , "foldable-traversable"
+    , "foreign-object"
+    , "integers"
+    , "maybe"
+    , "newtype"
+    , "numbers"
+    , "prelude"
+    , "strings"
+    , "tuples"
+    ]
+  , repo = "https://github.com/afcondon/purescript-hawser.git"
+  , version = "v0.1.1"
+  }
+, hawser-fetch =
+  { dependencies = [ "aff", "effect", "either", "hawser", "prelude" ]
+  , repo = "https://github.com/afcondon/purescript-hawser-fetch.git"
+  , version = "v0.1.0"
+  }
 , heckin =
   { dependencies =
     [ "arrays"
@@ -3560,7 +3585,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-layout.git"
-  , version = "v0.7.0"
+  , version = "v0.7.1"
   }
 , hylograph-layout-components =
   { dependencies =
@@ -3622,7 +3647,7 @@
     , "tree-rose"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-optics.git"
-  , version = "v0.2.1"
+  , version = "v0.3.0"
   }
 , hylograph-selection =
   { dependencies =
