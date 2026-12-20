@@ -763,6 +763,20 @@
     "repo": "https://github.com/albertprz/purescript-bookhound.git",
     "version": "v0.1.7"
   },
+  "bosun-state": {
+    "dependencies": [
+      "argonaut-core",
+      "either",
+      "foreign-object",
+      "hawser",
+      "maybe",
+      "prelude",
+      "strings",
+      "tuples"
+    ],
+    "repo": "https://github.com/afcondon/purescript-bosun-state.git",
+    "version": "v0.1.0"
+  },
   "bower-json": {
     "dependencies": [
       "argonaut-codecs",
@@ -3452,7 +3466,7 @@
       "web-uievents"
     ],
     "repo": "https://github.com/afcondon/purescript-halogen-widgets.git",
-    "version": "v0.6.0"
+    "version": "v0.6.1"
   },
   "halogen-xterm": {
     "dependencies": [
