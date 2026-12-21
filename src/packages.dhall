@@ -2197,6 +2197,19 @@
   , repo = "https://github.com/easafe/purescript-flame.git"
   , version = "v1.6.0"
   }
+, flight-calendar =
+  { dependencies =
+    [ "arrays"
+    , "either"
+    , "foldable-traversable"
+    , "maybe"
+    , "prelude"
+    , "simple-json"
+    , "strings"
+    ]
+  , repo = "https://github.com/gusgordon/purescript-flight-calendar.git"
+  , version = "v1.0.0"
+  }
 , float32 =
   { dependencies = [ "gen", "maybe", "prelude" ]
   , repo = "https://github.com/purescript-contrib/purescript-float32.git"
