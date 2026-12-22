@@ -702,6 +702,11 @@
   , repo = "https://github.com/afcondon/purescript-bosun-state.git"
   , version = "v0.1.0"
   }
+, bounded-fill =
+  { dependencies = [ "foldable-traversable", "maybe", "prelude" ]
+  , repo = "https://github.com/poyeshsoftware/purescript-bounded-fill.git"
+  , version = "v0.1.0"
+  }
 , bower-json =
   { dependencies =
     [ "argonaut-codecs"
@@ -3261,7 +3266,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-harmonia.git"
-  , version = "v0.3.0"
+  , version = "v0.3.1"
   }
 , hawser =
   { dependencies =
@@ -3487,7 +3492,7 @@
     ]
   , repo =
     "https://github.com/afcondon/purescript-hylograph-flow-file-format.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , hylograph-flow-render =
   { dependencies =
@@ -4433,7 +4438,7 @@
   { dependencies =
     [ "foldable-traversable", "maybe", "newtype", "numbers", "prelude" ]
   , repo = "https://github.com/afcondon/purescript-linear.git"
-  , version = "v0.2.0"
+  , version = "v0.2.1"
   }
 , lists =
   { dependencies =
