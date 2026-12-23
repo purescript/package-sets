@@ -4832,7 +4832,7 @@
       "unsafe-coerce"
     ],
     "repo": "https://github.com/rowtype-yoga/purescript-literals.git",
-    "version": "v1.0.2"
+    "version": "v1.0.3"
   },
   "logging": {
     "dependencies": [
@@ -7072,47 +7072,43 @@
     "dependencies": [
       "aff",
       "aff-promise",
+      "argonaut-codecs",
       "argonaut-core",
       "arraybuffer-types",
       "arrays",
       "bifunctors",
-      "console",
+      "datetime",
       "dom-indexed",
       "effect",
       "either",
+      "enums",
       "exceptions",
-      "fetch",
       "foldable-traversable",
+      "foreign",
       "foreign-object",
       "functions",
-      "integers",
       "maybe",
       "media-types",
-      "newtype",
       "nullable",
-      "parallel",
       "prelude",
       "record",
       "refs",
       "strings",
       "tailrec",
-      "transformers",
       "tuples",
       "type-equality",
       "unsafe-coerce",
-      "web-clipboard",
       "web-dom",
       "web-events",
       "web-fetch",
+      "web-file",
       "web-html",
-      "web-pointerevents",
       "web-streams",
-      "web-touchevents",
       "web-uievents",
       "web-xhr"
     ],
     "repo": "https://github.com/arazorda/purs-solid.git",
-    "version": "v0.3.1"
+    "version": "v0.4.0"
   },
   "pursfmt": {
     "dependencies": [
