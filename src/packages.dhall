@@ -3436,7 +3436,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-components.git"
-  , version = "v0.1.3"
+  , version = "v0.1.4"
   }
 , hylograph-d3-kernel =
   { dependencies =
@@ -3514,7 +3514,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-flow-render.git"
-  , version = "v0.8.0"
+  , version = "v0.9.0"
   }
 , hylograph-forces =
   { dependencies =
@@ -3578,7 +3578,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-graph-json.git"
-  , version = "v0.2.0"
+  , version = "v0.2.1"
   }
 , hylograph-isometric =
   { dependencies =
@@ -3594,7 +3594,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-isometric.git"
-  , version = "v0.1.1"
+  , version = "v0.2.0"
   }
 , hylograph-layout =
   { dependencies =
@@ -3635,7 +3635,7 @@
     ]
   , repo =
     "https://github.com/afcondon/purescript-hylograph-layout-components.git"
-  , version = "v0.1.0"
+  , version = "v0.1.1"
   }
 , hylograph-music =
   { dependencies =
@@ -3651,7 +3651,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-music.git"
-  , version = "v0.4.2"
+  , version = "v0.5.0"
   }
 , hylograph-onion =
   { dependencies =
@@ -3663,7 +3663,7 @@
     , "prelude"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-onion.git"
-  , version = "v0.1.0"
+  , version = "v0.2.0"
   }
 , hylograph-optics =
   { dependencies =
@@ -3683,7 +3683,8 @@
   }
 , hylograph-selection =
   { dependencies =
-    [ "arrays"
+    [ "arraybuffer-types"
+    , "arrays"
     , "colors"
     , "contravariant"
     , "control"
@@ -3696,7 +3697,9 @@
     , "hylograph-graph"
     , "hylograph-transitions"
     , "integers"
+    , "lazy"
     , "lists"
+    , "matryoshka"
     , "maybe"
     , "newtype"
     , "nullable"
@@ -3712,11 +3715,10 @@
     , "unsafe-coerce"
     , "web-dom"
     , "web-html"
-    , "web-pointerevents"
     , "web-uievents"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-selection.git"
-  , version = "v0.8.0"
+  , version = "v2.0.0"
   }
 , hylograph-simulation =
   { dependencies =
@@ -3745,7 +3747,7 @@
     , "web-dom"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-simulation.git"
-  , version = "v2.0.3"
+  , version = "v3.0.0"
   }
 , hylograph-simulation-core =
   { dependencies =
@@ -3773,7 +3775,7 @@
     ]
   , repo =
     "https://github.com/afcondon/purescript-hylograph-simulation-halogen.git"
-  , version = "v0.6.1"
+  , version = "v0.6.2"
   }
 , hylograph-transitions =
   { dependencies =
@@ -3796,7 +3798,7 @@
 , hylograph-wasm-kernel =
   { dependencies = [ "aff", "effect", "hylograph-simulation", "prelude" ]
   , repo = "https://github.com/afcondon/purescript-hylograph-wasm-kernel.git"
-  , version = "v1.0.1"
+  , version = "v1.0.2"
   }
 , hyrule =
   { dependencies =
@@ -7468,7 +7470,7 @@
 , sigil-hats =
   { dependencies = [ "hylograph-selection", "maybe", "prelude", "sigil" ]
   , repo = "https://github.com/afcondon/purescript-sigil-hats.git"
-  , version = "v0.3.2"
+  , version = "v0.3.3"
   }
 , signal =
   { dependencies =
@@ -7850,6 +7852,21 @@
     [ "effect", "partial", "prelude", "tailrec", "unsafe-coerce" ]
   , repo = "https://github.com/purescript/purescript-st.git"
   , version = "v6.2.1"
+  }
+, stablecoin-hot-submit =
+  { dependencies =
+    [ "aff"
+    , "aff-promise"
+    , "argonaut-core"
+    , "effect"
+    , "either"
+    , "foreign-object"
+    , "maybe"
+    , "prelude"
+    , "strings"
+    ]
+  , repo = "https://github.com/payzum-hq/purescript-stablecoin-hot-submit.git"
+  , version = "v0.1.0"
   }
 , statistics =
   { dependencies =
