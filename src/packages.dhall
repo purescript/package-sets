@@ -3554,7 +3554,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-graph.git"
-  , version = "v0.3.2"
+  , version = "v0.3.3"
   }
 , hylograph-graph-json =
   { dependencies =
