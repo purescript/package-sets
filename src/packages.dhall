@@ -6293,7 +6293,7 @@
 , prelude =
   { dependencies = [] : List Text
   , repo = "https://github.com/purescript/purescript-prelude.git"
-  , version = "v6.0.3"
+  , version = "v6.0.4"
   }
 , prettier-printer =
   { dependencies =
