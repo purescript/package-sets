@@ -1288,7 +1288,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/purescript-contrib/purescript-css.git"
-  , version = "v6.1.1"
+  , version = "v6.1.2"
   }
 , css-class-name-extractor =
   { dependencies =
@@ -3266,7 +3266,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-harmonia.git"
-  , version = "v0.3.1"
+  , version = "v0.4.0"
   }
 , hawser =
   { dependencies =
@@ -3436,7 +3436,7 @@
     , "tuples"
     ]
   , repo = "https://github.com/afcondon/purescript-hylograph-components.git"
-  , version = "v0.1.4"
+  , version = "v0.1.5"
   }
 , hylograph-d3-kernel =
   { dependencies =
