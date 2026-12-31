@@ -988,6 +988,27 @@
   , repo = "https://github.com/m15a/purescript-choku.git"
   , version = "v1.0.2"
   }
+, chrome-extension =
+  { dependencies =
+    [ "aff"
+    , "aff-promise"
+    , "arrays"
+    , "effect"
+    , "either"
+    , "exceptions"
+    , "foldable-traversable"
+    , "foreign"
+    , "foreign-object"
+    , "maybe"
+    , "nullable"
+    , "numbers"
+    , "prelude"
+    , "transformers"
+    , "yoga-json"
+    ]
+  , repo = "https://github.com/birdgg/purescript-chrome-extension.git"
+  , version = "v0.1.0"
+  }
 , classless =
   { dependencies = [ "heterogeneous", "prelude", "record", "unsafe-coerce" ]
   , repo = "https://github.com/m-bock/purescript-classless.git"
@@ -9653,7 +9674,7 @@
     , "web-html"
     ]
   , repo = "https://github.com/purescript-web/purescript-webgpu.git"
-  , version = "v0.0.2"
+  , version = "v0.0.3"
   }
 , which =
   { dependencies =
